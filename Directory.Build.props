@@ -1,0 +1,32 @@
+<Project>
+  <!-- Common properties for all projects in the solution -->
+  <PropertyGroup>
+    <!-- Product -->
+    <Product>Trigloom Automations</Product>
+
+    <!-- Target Framework -->
+    <TargetFramework>net8.0</TargetFramework>
+    
+    <!-- Language version -->
+    <LangVersion>latest</LangVersion>
+    
+    <!-- Enable nullable reference types -->
+    <Nullable>enable</Nullable>
+    
+    <!-- Enable implicit usings (global using directives) -->
+    <ImplicitUsings>enable</ImplicitUsings>
+    
+    <!-- Enable source link for debugging NuGet packages -->
+    <EnableSourceLink>true</EnableSourceLink>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    
+    <!-- Versioning (can be overridden per project) -->
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <InformationalVersion>1.0.0</InformationalVersion>
+  </PropertyGroup>
+</Project>
