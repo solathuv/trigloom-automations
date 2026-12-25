@@ -1,5 +1,15 @@
-<?xml version="1.0" encoding="utf-8"?>
+
 <Solution FileFormatVersion="1.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Folder Name="/src/" xmlns="">
+    <Project Path="src/Trigloom.Abstractions/Trigloom.Abstractions.csproj" />
+    <Project Path="src/Trigloom.Core/Trigloom.Core.csproj" />
+    <Project Path="src/Trigloom.Desktop/Trigloom.Desktop.csproj" />
+    <Project Path="src/Trigloom.Infrastructure/Trigloom.Infrastructure.csproj" />
+    <Project Path="src/Trigloom.Mcp/Trigloom.Mcp.csproj" />
+    <Project Path="src/Trigloom.Nodes/Trigloom.Nodes.csproj" />
+    <Project Path="src/Trigloom.Platform/Trigloom.Platform.csproj" />
+    <Project Path="src/Trigloom.Plugins/Trigloom.Plugins.csproj" />
+  </Folder>
   <Properties />
   <Projects />
 </Solution>

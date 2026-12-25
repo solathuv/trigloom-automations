@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Trigloom.Infrastructure\Trigloom.Infrastructure.csproj" />
+    <ProjectReference Include="..\Trigloom.Mcp\Trigloom.Mcp.csproj" />
+    <ProjectReference Include="..\Trigloom.Nodes\Trigloom.Nodes.csproj" />
+    <ProjectReference Include="..\Trigloom.Platform\Trigloom.Platform.csproj" />
+  </ItemGroup>
+
+</Project>
